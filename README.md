@@ -15,7 +15,7 @@ Systems administrator focused on Linux, observability and automation. I also bui
 
 ## Coming soon
 
-| Project | Notes |
-| --- | --- |
-| **Corvus** | Finds where a photo was taken, down to the street. Rust and CUDA. *Private, preparing for public release.* |
-| **Infrensic** | Monitoring for hosts, containers and apps, built to be driven by AI. Rust. *Private, preparing for public release.* |
+| Project | Notes | Stack |
+| --- | --- | --- |
+| **Corvus** | Finds where a photo was taken, down to the street. *Finished, private while I prepare the public release.* | Rust, CUDA, LibTorch (MegaLoc, DISK, LightGlue), IVF-PQ search with AVX-512, MapLibre |
+| **Infrensic** | Monitoring for hosts, containers and apps, built to be driven by AI. *In development.* | Rust agent with eBPF, Rust server, ClickHouse, PostgreSQL, OpenTelemetry (OTLP), React and TypeScript |
